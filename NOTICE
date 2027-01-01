@@ -1,0 +1,8 @@
+PR Watch adapts the snapshot/diff, head-scoped CI, feedback de-duplication and
+claim-before-dispatch approach in Every's ce-babysit-pr helper to JavaScript.
+
+Source: https://github.com/EveryInc/compound-engineering-plugin/blob/compound-engineering-v3.40.0/skills/ce-babysit-pr/scripts/pr-snapshot
+Copyright (c) 2025 Every. MIT license, reproduced in LICENSE.
+
+This independent CodexHost extension uses its own scheduling, delivery policy,
+user interface and release ancestry checks. It does not bundle the Codex plugin.

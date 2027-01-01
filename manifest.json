@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 2,
+  "id": "pr-watch",
+  "name": {
+    "en": "Contribution Watch",
+    "zh-CN": "贡献跟进"
+  },
+  "version": "0.6.0",
+  "author": "Paiven",
+  "repository": "https://github.com/paiwoo/codexhost-pr-watch",
+  "description": {
+    "en": "Track issues, PR reviews and releases. Archive finished work and send new feedback to a trusted chat.",
+    "zh-CN": "跟进工单回复、PR 评审与发版。已结束的贡献自动归档，可将新反馈交给指定会话持续分析。"
+  },
+  "details": {
+    "en": "Chat analysis is opt-in and may use model credits. A shared daily allowance resets at local midnight. You can adjust or remove it. Existing permissions remain limited.",
+    "zh-CN": "会话分析需单独授权，可能消耗模型额度。每天默认共享 20 批，午夜恢复，可调整或不限批数。原有授权范围不变。"
+  },
+  "categories": [
+    "workflow",
+    "integrations"
+  ],
+  "icon": "assets/icon.png",
+  "page": {
+    "apiVersion": 1,
+    "entry": "page/index.mjs",
+    "style": "page/style.css",
+    "title": {
+      "en": "Contribution Watch",
+      "zh-CN": "贡献跟进"
+    }
+  },
+  "widget": {
+    "apiVersion": 1,
+    "entry": "widget/index.mjs",
+    "style": "widget/style.css"
+  },
+  "backend": {
+    "apiVersion": 1,
+    "entry": "backend/index.mjs"
+  }
+}

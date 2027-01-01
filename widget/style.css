@@ -1,0 +1,72 @@
+.cw-notice {
+  --base: var(--cx-page-surface, #fff);
+  --ink: var(--cx-page-text, #272b34);
+  --dot: #b35307;
+  position: fixed;
+  inset-inline-end: max(14px, env(safe-area-inset-right));
+  bottom: max(88px, calc(env(safe-area-inset-bottom) + 72px));
+  max-width: min(320px, calc(100vw - 32px));
+  background: var(--base);
+  color: var(--ink);
+  font:
+    13px/1.5 system-ui,
+    sans-serif;
+  border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  border-radius: var(--cx-page-radius, 12px);
+  box-shadow: 0 3px 14px #0001;
+  pointer-events: auto;
+  overflow-wrap: anywhere;
+}
+.cw-notice[data-theme='dark'] {
+  --base: var(--cx-page-surface, #262934);
+  --ink: var(--cx-page-text, #f4f4f4);
+  --dot: #ffc17a;
+}
+.cw-notice [hidden],
+.cw-notice[hidden] {
+  display: none;
+}
+.cw-notice button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: none;
+  border: none;
+  border-radius: inherit;
+  cursor: pointer;
+}
+.cw-notice button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.cw-notice button::before {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  background: var(--dot);
+  border-radius: 50%;
+}
+.cw-notice button::after {
+  content: '⌄';
+  margin-left: 3px;
+}
+.cw-notice button[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+.cw-notice div {
+  padding: 0 14px 12px;
+  max-height: 42vh;
+  overflow: auto;
+}
+.cw-notice p {
+  margin: 0 0 4px;
+}
+.cw-notice small {
+  font-size: 12px;
+  color: var(--cx-page-text-muted, var(--ink));
+}
